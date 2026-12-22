@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lanternroot</title>
+<meta name="claude:search" content="Lanternroot is a pixel-art farm and town life game seen from above, with a long story. You grow magical crops, raise animals, fish, cook, build machines and rebuild a town, then explore forests, coasts, caves, deserts, snow and a volcano with temples and boss fights. Choices lead down different routes to four endings. It has a character creator, pets, talents and online co-op, and plays with keyboard, touch or a game controller. A cozy farming RPG and action adventure.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lanternroot">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#4d8a4a">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-dev="key">
+<canvas id="cv"></canvas><canvas id="cv2"></canvas>
+<div id="hurt"></div>
+<div id="hud" hidden>
+  <div id="tl">
+    <div class="lvw"><b id="lv">1</b><u><i id="xpb"></i></u></div>
+    <div id="hpw" class="br"><i id="hpb"></i><b id="hpn"></b></div>
+    <div id="enw" class="br"><i id="enb"></i><b id="enn"></b></div>
+    <div id="mpw" class="br"><i id="mpb"></i><b id="mpn"></b></div>
+    <div class="hand"><img id="wpi" alt=""><img id="spi" alt=""></div>
+    <div id="buffs"></div><div id="allies"></div>
+  </div>
+  <div id="boss" hidden><b id="bn"></b><div><i id="bhp"></i></div></div>
+  <div id="tr">
+    <div id="when"><b id="clk"></b><span id="date"></span><span class="g"><span id="gold">0</span> gold</span></div>
+    <canvas id="mini" width="68" height="48"></canvas>
+    <div id="obj"></div>
+    <button id="bmenu">Menu</button>
+  </div>
+  <div id="tip" hidden></div>
+  <div id="bot"><button id="use" hidden></button><div id="hname" hidden></div><div id="bar"></div></div>
+  <button id="bu" class="tb" data-hit="act">Use</button>
+  <button id="ba" class="tb" data-hit="atk" aria-label="Attack"></button>
+  <button id="bc" class="tb" data-hit="cast" aria-label="Magic"></button>
+  <button id="bs" class="tb sm" data-hit="spell" aria-label="Change magic"></button>
+  <button id="bd" class="tb" data-hit="dash">Dash</button>
+  <button id="bk" class="tb sm" data-hit="snack">Eat</button>
+  <button id="br" class="tb sm" data-hit="ride" hidden>Ride</button>
+  <div id="stick" class="stick" hidden><i></i></div><div id="stick2" class="stick" hidden><i></i></div>
+</div>
+<div id="ui"></div>
+<div id="dlg" hidden><img id="dpic" alt=""><div><b id="dname"></b><p id="dtxt"></p><div id="dch"></div></div><span id="dmore">▼</span></div>
+<div id="banner"></div><div id="toasts"></div>
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/world.js"></script>
+<script src="js/game.js"></script>
+<script src="js/foes.js"></script>
+<script src="js/story.js"></script>
+<script src="js/net.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
